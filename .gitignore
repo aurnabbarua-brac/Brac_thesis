@@ -45,6 +45,7 @@ desktop.ini
 
 dataset/
 external_test/
+!external_test/test_dataset.csv
 # ============================================================
 # Trained Models
 # ============================================================
